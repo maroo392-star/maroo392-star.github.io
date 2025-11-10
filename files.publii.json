@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "254d27c458445d9362b4cd0d19126ab5"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "b211c1d2754ecaf01baa54ce9fbe3917"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "03b5bfd9ba712412a6a3e654ddbbf0d4"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "62f394fac5c9de2d16dd08113efe7cae"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "8db2208f62061c840ad7ad873b9352b9"
+    },
+    {
+        "path": "kmbwnd-sry",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/kmbwnd-sry/index.html",
+        "type": "file",
+        "md5": "e66013ff667d33b4a34e7efc0cf0894e"
+    },
+    {
+        "path": "learn-quran-online-academy-the-smart-way-to-connect-with-the-words-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-online-academy-the-smart-way-to-connect-with-the-words-of-allah/index.html",
+        "type": "file",
+        "md5": "bf8da16da211ad16c0b9d4782340271e"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/IMG-20240125-WA0060.jpg",
+        "type": "file",
+        "md5": "28267d6e0ae077ebd6aceaba3a15af31"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/IMG-20240125-WA0060-2xl.jpg",
+        "type": "file",
+        "md5": "eb4c1c098ed5a99fe072bef4d5877e82"
+    },
+    {
+        "path": "/media/website/responsive/IMG-20240125-WA0060-lg.jpg",
+        "type": "file",
+        "md5": "eb4c1c098ed5a99fe072bef4d5877e82"
+    },
+    {
+        "path": "/media/website/responsive/IMG-20240125-WA0060-md.jpg",
+        "type": "file",
+        "md5": "0075799cec72f43ce689e6dab9f22f3e"
+    },
+    {
+        "path": "/media/website/responsive/IMG-20240125-WA0060-sm.jpg",
+        "type": "file",
+        "md5": "1b72bd65ec47b0c8cbad9380fa815c5f"
+    },
+    {
+        "path": "/media/website/responsive/IMG-20240125-WA0060-xl.jpg",
+        "type": "file",
+        "md5": "eb4c1c098ed5a99fe072bef4d5877e82"
+    },
+    {
+        "path": "/media/website/responsive/IMG-20240125-WA0060-xs.jpg",
+        "type": "file",
+        "md5": "7a3259fdb9ec8acd71f4e0840e97c328"
+    },
+    {
+        "path": "quran-recitation-classes-online-a-complete-guide-to-learning-the-quran-from-anywhere",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-recitation-classes-online-a-complete-guide-to-learning-the-quran-from-anywhere/index.html",
+        "type": "file",
+        "md5": "d3ea9c32a0049def0fb77c26efd8eba3"
+    },
+    {
+        "path": "quran-recitation-classes-online-bridging-faith-and-modern-learning",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-recitation-classes-online-bridging-faith-and-modern-learning/index.html",
+        "type": "file",
+        "md5": "e3ce455dca60b2a1b19a98af3a064f6e"
+    },
+    {
+        "path": "quran-recitation-classes-online-the-modern-way-to-master-tajweed-and-connect-with-the-quran",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-recitation-classes-online-the-modern-way-to-master-tajweed-and-connect-with-the-quran/index.html",
+        "type": "file",
+        "md5": "38b53c6c1e1fbcfefc9da3a6cc1d31ec"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "928fa74175767872a6a838a715105a6b"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "36a0a2d29dbd7963863b50fa2b465a48"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "c9938677307fa6da91a6578a125f9b59"
+    }
+]
